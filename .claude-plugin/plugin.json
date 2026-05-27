@@ -1,0 +1,11 @@
+{
+  "name": "specmd",
+  "description": "Spec-driven development. Break any task into atomic, agent-ready GitHub issues before you ship.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jia Wei Ng"
+  },
+  "repository": "https://github.com/amajorai/spec.md",
+  "license": "MIT",
+  "keywords": ["spec", "planning", "github-issues", "decomposition", "workflow"]
+}

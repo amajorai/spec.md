@@ -1,0 +1,13 @@
+{
+  "name": "specmd",
+  "owner": {
+    "name": "Jia Wei Ng"
+  },
+  "plugins": [
+    {
+      "name": "specmd",
+      "description": "Spec-driven development. Break any task into atomic, agent-ready GitHub issues before you ship.",
+      "source": "."
+    }
+  ]
+}
