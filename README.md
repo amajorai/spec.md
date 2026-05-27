@@ -14,7 +14,7 @@ Spec-driven development for Claude Code. Takes any task — a one-liner, a vague
 ## Quickstart
 
 ```bash
-npx skills add amajorai/spec.md
+npx skills add -g amajorai/spec.md
 ```
 
 Then in Claude Code:
@@ -27,12 +27,6 @@ or with a vague brief:
 
 ```
 /spec I want to add payments to my app
-```
-
-### Update
-
-```bash
-npx skills update spec -y
 ```
 
 ### Claude Code plugin

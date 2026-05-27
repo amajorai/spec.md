@@ -332,15 +332,15 @@ Offer the next step based on what is found (check both global and project-local 
 Ready to ship? Choose your path:
 
   Autonomous (24/7):
-    npx skills add amajorai/party.md
+    npx skills add -g amajorai/party.md
     Then: /party
 
   Full quality pipeline (one unit at a time):
-    npx skills add amajorai/ship.md
+    npx skills add -g amajorai/ship.md
     Then: /ship <unit title>
 
   Streamlined (one unit at a time):
-    npx skills add amajorai/ship-fast.md
+    npx skills add -g amajorai/ship-fast.md
     Then: /ship-fast <unit title>
 ```
 
