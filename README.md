@@ -29,6 +29,23 @@ or with a vague brief:
 /spec I want to add payments to my app
 ```
 
+### Update
+
+```bash
+# Update this skill
+npx skills update spec
+
+# Update all installed skills (interactive scope prompt)
+npx skills update
+
+# Update only global or project skills
+npx skills update -g
+npx skills update -p
+
+# Non-interactive (auto-detects scope)
+npx skills update -y
+```
+
 ### Claude Code plugin
 
 ```
