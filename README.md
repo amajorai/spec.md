@@ -108,9 +108,9 @@ Each sub-issue is written so a single agent can pick it up cold and close it wit
 - 🪅 **[vibe.md](https://github.com/amajorai/vibe.md)** — provision your production server and deploy pipeline before you start shipping units.
 - 🔎 **[fix.md](https://github.com/amajorai/fix.md)** — when a shipped unit breaks something, fix it surgically without re-speccing the whole project.
 - 🎬 **[replay.md](https://github.com/amajorai/replay.md)** — record video proof of each shipped unit working and attach it to the closed issue.
-- ⚡ **[amajorai/skills](https://github.com/amajorai/skills)** — edge cases, E2E, auth, payments, SEO, CI, and 20+ more skills that individual units will need.
 - 🧪 **[sandbox.md](https://github.com/amajorai/sandbox.md)** to build each atomic spec unit inside an isolated cloud sandbox — clean environment per unit, no interference between parallel builds.
-- 📋 **[ctx.md](https://github.com/amajorai/ctx.md)** to initialize workspace context before speccing — agents decompose tasks faster when they already know the codebase layout and conventions.
+- 📋 **[context.md](https://github.com/amajorai/context.md)** to initialize workspace context before speccing — agents decompose tasks faster when they already know the codebase layout and conventions.
+- ⚡ **[amajorai/skills](https://github.com/amajorai/skills)** — edge cases, E2E, auth, payments, SEO, CI, and 20+ more skills that individual units will need.
 
 ## Skills
 
