@@ -45,8 +45,10 @@ These two phases run as a single loop. The goal is to arrive at a complete, unam
 - Existing codebase patterns, stack, and constraints (skip in greenfield; defer to interview)
 - Acceptance criteria for the overall goal
 - Atomicity threshold: roughly how large should a single unit be? Default is 200-600 LOC of net change across no more than 5 files, with 2-5 acceptance criteria. Confirm or adjust with the user.
-- GitHub issues: create issues for each atomic task? Set `SPEC_GH_ENABLED=true` or `false`.
 - Existing GitHub issues or milestones to link against (to avoid duplicates)
+
+**User-preference area — exploration CANNOT resolve this. You MUST ask it explicitly during Step B, regardless of what the codebase contains. Never mark it Resolved from exploration findings. No exceptions:**
+- GitHub issues: "Should I create GitHub issues for each atomic task?" → sets `SPEC_GH_ENABLED` (true/false)
 
 ### Loop iteration
 
